@@ -1,4 +1,4 @@
-The templates used, including the custom template, use the [liquid markup](http://liquidmarkup.org/). The default custom formatter template shows how you can use the supported fields:
+The templates used, including the custom template, use the [liquid markup](http://liquidmarkup.org/). The [default custom formatter template](https://github.com/suterma/CopyForReview/blob/master/Source/Codeministry.CopyForReview.Formatters/ToCustom.txt) shows how you can use the supported fields:
 ### DeindentedSelectedText
 The selected text, with the indentation removed as much as possible.
 
